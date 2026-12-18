@@ -1,34 +1,33 @@
-# Romario Destine
+## Romario Destine
 
-I'm a Computer Science student at FIU, graduating December 2027. I transferred in from Palm Beach State and I've been building as much as I can since.
+CS student at FIU, graduating December 2027. Backend, systems, and AI tooling.
 
-Most of what I make is full-stack web stuff, and lately I've been getting into AI tools and open source. I also work part-time in sales, so I'm used to explaining things to people who don't care about the tech. That helps more than you'd think.
+### Open Source
 
-Right now I'm looking for a software engineering internship for Summer 2027.
+**IBM Mellea** [Cross-model text-to-SQL benchmark](https://github.com/swith004/mellea-nl2sql/pull/24)
+Merged upstream after two rounds of maintainer review. Baseline SQL generation vs.
+a validate-and-repair loop across 2 Granite models and 32 queries. Reported a null
+result when the initial accuracy gain failed to reproduce on the canonical database.
 
-## What I've built
+**Ortus Solutions** BoxLang Language Server, BLIDE-320
+Test suite for document highlighting of local variables and parameters.
 
-**[Medication Reminder](https://github.com/romariodestine-dev/Medication-Reminder)**
-A Flask and MySQL app that emails and texts people when it's time to take their meds. I built it for my own family, then deployed it on Railway. ([live demo](https://medication-reminder-production-cec7.up.railway.app))
+### Projects
 
-**BXForge**
-An AI multi-agent framework built at the BoxLang + AI Hackathon with a team of four. It scaffolds, tests, and evaluates custom developer agents. Built with BoxLang, React, and the OpenAI API.
+[Medication Reminder](https://github.com/romariodestine-dev/Medication-Reminder)
+Flask, MySQL, Twilio, SMTP. Scheduler polling a 3-table schema every 60 seconds
+with an idempotent send-guard that cut duplicate notifications to zero.
 
-**[GridSync](https://github.com/HarshJha1818/Shell-hacks-gridlock-)**
-Our ShellHacks project. It maps planned utility work, flags when two projects are about to dig up the same street, and uses Gemini to suggest how they could coordinate.
+[GridSync](https://devpost.com/software/gridsync-xc6juq)
+ShellHacks 2026. Interactive map surfacing utility project overlaps, wired to
+Gemini for coordination plans.
 
-**FoodRun**
-A food-ordering web app built with PHP, MySQL, and JavaScript for my database class. I handled the frontend and kept the team organized.
+**Round-Robin Scheduler and Thread Pipeline**
+C, POSIX threads, semaphores. Bounded buffer producer-consumer. 500 deadlock runs
+and 500 race-condition runs, clean.
 
-## What I'm working on now
+### Stack
 
-- Contributing to BoxLang, an open-source language by Ortus Solutions, with my team in CIS 3590
-- Learning more about LLMs and systems programming in C
-
-## Tools I use
-
-Python, JavaScript, PHP, C, C#, SQL, Flask, React, Node.js, Express, MySQL, Git, Linux
-
-## Reach me
-
-[LinkedIn](https://linkedin.com/in/romario-destine) · rdest008@fiu.edu
+Python, Java, C, C#, SQL, JavaScript, BoxLang
+Flask, React, Node.js, .NET, Godot
+MySQL, MongoDB, SQLite, Docker, Git, Linux
